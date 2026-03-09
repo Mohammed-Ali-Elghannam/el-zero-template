@@ -1,0 +1,81 @@
+@use '../../../variables' as *;
+.main-title{
+        cursor: pointer;
+        z-index: 1;
+        margin: 0 auto 80px;
+        font-size: 30px;
+        text-transform: uppercase;
+        padding: 10px 20px;
+        width: fit-content;
+        position: relative;
+        border: 2px solid black;
+        transition: 0.3s;
+
+        &:hover{
+
+                color: white;
+                border: 2px solid white;
+                transition-delay: 0.3s ;
+                
+
+                &::before{
+                        z-index: -1;
+                        animation: left-move 0.3s forwards;
+                }
+
+                &::after{
+                        z-index: -1;
+                        animation: right-move 0.3s forwards;
+                }
+        }
+
+        &::before , &::after{
+                content: "";
+                position: absolute;
+                background-color: $primary-color;
+                width: 20px;
+                height: 20px;
+                border-radius: 50%;
+                top: 50%;
+                transform: translateY(-50%);
+        }
+
+        &::before{
+                left: -30px;
+        }
+
+        &::after{
+                right: -30px;
+        }
+
+}
+
+@keyframes left-move {
+        50% {
+                left: 0;
+                width: 20px;
+                height: 20px;
+        }
+
+        100% {
+                left: 0;
+                border-radius: 0;
+                width: 100%;
+                height: 100%;
+        }
+}
+
+@keyframes right-move {
+        50% {
+                right: 0;
+                width: 20px;
+                height: 20px;
+        }
+
+        100% {
+                right: 0;
+                border-radius: 0;
+                width: 100%;
+                height: 100%;
+        }
+}

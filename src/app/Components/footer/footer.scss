@@ -1,0 +1,133 @@
+@use '../../../variables' as *;
+
+.footer{
+        padding: 70px 0 0 ;
+        background-color: #191919;
+
+        .container{
+                display: grid;
+                grid-template-columns: repeat(auto-fill,minmax(250px , 1fr));
+                gap:40px;
+                
+                .box{
+                        h3{
+                                color: white;
+                                font-size: 50px;
+                                font-weight: 600;
+                                margin: 0 0 20px;
+                        }
+
+                        .social{
+                                display: flex;
+
+                                li{
+                                        margin-right: 10px;
+                                        a{
+                                                background-color: #313131;
+                                                color: #b9b9b9;
+                                                display: inline-flex;
+                                                justify-content: center;
+                                                align-items: center;
+                                                width: 50px;
+                                                height: 50px;
+                                                font-size: 20px;
+                                                transition: 0.3s;
+
+                                                .facebook{
+                                                        &:hover{
+                                                                background-color: #1877f2;
+                                                        }
+                                                }
+                                                .twitter{
+                                                        &:hover{
+                                                                background-color: #1da1fa;
+                                                        }
+                                                }
+                                                .youtube{
+                                                        &:hover{
+                                                                background-color: #ff0000;
+                                                        }
+                                                }
+                                        }
+                                }
+
+                        }
+
+                        .text{
+                                line-height: 2;
+                                color: #b9b9b9;
+                        }
+
+                        .links{
+
+                                li{
+                                        padding: 15px 0;
+                                        transition: 0.3s;
+
+                                        &:not(:last-child){
+                                                border-bottom: 1px solid #444;
+                                        }
+
+                                        &:hover{
+                                                padding-left: 10px;
+
+                                                a{
+                                                        color: white;
+                                                }
+                                        }
+
+                                        a{
+                                                color: #b9b9b9;
+                                                transition: 0.3s;
+
+                                                i{
+                                                        font-weight: bold;
+                                                        color: $primary-color;
+                                                        margin-right: 10px;
+                                                }
+                                        }
+                                }
+
+                        }
+
+                        .line{
+                                display: flex;
+                                align-items: center;
+                                margin-bottom: 30px;
+                                color: #b9b9b9;
+
+                                i{
+                                        font-size: 25px;
+                                        color: $primary-color;
+                                        margin-right: 10px;
+                                }
+
+                                .info{
+                                        line-height: 1.7;
+                                        flex:1;
+                                }
+                                span{
+                                        display: block;
+                                }
+                        }
+                }
+
+                .footer-gallery{
+
+                        img{
+                                width: 78px;
+                                border: 3px solid white;
+                                margin: 2px;
+
+                        }
+                }
+        }
+
+        .copyright{
+                padding: 25px 0;
+                text-align: center;
+                color: white;
+                margin: 50px 0 0 ;
+                border-top: 1px solid #444;
+        }
+}

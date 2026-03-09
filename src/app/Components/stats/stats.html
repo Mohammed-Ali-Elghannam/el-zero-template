@@ -1,0 +1,13 @@
+<div class="stats">
+        <h2>Our Awsome Stats</h2>
+        <div class="container">
+                @for (item of data; track item.text) {
+                <div class="box">
+                        <i [ngClass]="item.icon"></i>
+                        <span class="number">{{item.count}}</span>
+                        <span class="text">{{item.text}}</span>
+                </div>
+                }
+
+        </div>
+</div>

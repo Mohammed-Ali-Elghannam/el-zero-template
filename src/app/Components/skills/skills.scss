@@ -1,0 +1,23 @@
+
+.our-skills{
+        position: relative;
+        padding-bottom: 100px;
+        padding-top: 100px;
+
+        .container{
+                display:  flex;
+                align-items: center;
+
+                .skills{
+                        flex: 1;
+                }
+        }
+}
+
+@media(max-width:991px){
+        .container{
+                img{
+                        display: none;
+                }
+        }
+}

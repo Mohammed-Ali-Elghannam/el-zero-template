@@ -1,0 +1,11 @@
+
+<div class="gallery">
+        <app-main-title title="Gallery"></app-main-title>
+        <div class="container">
+                @for (image of images; track image) {
+                        <app-gallery-card [image]="image"></app-gallery-card>
+                }
+        </div>
+</div>
+
+

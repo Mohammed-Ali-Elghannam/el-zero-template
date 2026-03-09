@@ -1,0 +1,94 @@
+@use '../../../variables' as *;
+
+.stats{
+        padding-bottom: 100px;
+        padding-top: 100px;
+        position: relative;
+        background-image: url('../../../../public/imgs/stats.jpg');
+        background-size: cover;
+        min-height: 300px;
+
+
+        &::before{
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgb(255 255 255 / 95%);
+        }
+        h2{
+                font-size: 40px;
+                font-weight: bold;
+                width: fit-content;
+                margin: 0 auto 50px;
+                position: relative;
+        }
+
+        .container{
+
+                display: grid;
+                grid-template-columns: repeat(auto-fill , minmax(250px , 1fr));
+                gap: 20px;
+
+                .box{
+                        background-color: white;
+                        transition: 1s;
+                        padding: 30px 15px;
+                        text-align: center;
+                        position: relative;
+                        opacity: 0.8;
+                        transition: 0.3s;
+
+                        &::before , &::after{
+                                content: '';
+                                position: absolute;
+                                width: 5px;
+                                height: 0;
+                                transition: 1s;
+                                background-color: $primary-color;
+
+
+                        }
+
+                        &::before{
+                                top: 0;
+                                right: 0;
+                        }
+
+                        &::after{
+                                bottom: 0;
+                                left: 0;
+                        }
+
+                        &:hover{
+                                opacity: 1;
+
+                                &::before , &::after{
+                                        height: 100%;
+                                }
+
+                        }
+
+                      i{
+                        font-size: 40px;
+                      }
+
+                        .number{
+                                display: block;
+                                font-size: 40px;
+                                font-weight: bold;
+                                margin-top: 10px;
+                                margin-bottom: 10px;
+                        }
+
+                        .text{
+                                font-size: 25px;
+                                font-weight: bold;
+                                color: $primary-color;
+                                font-style: italic;
+                        }
+                }
+        }
+}

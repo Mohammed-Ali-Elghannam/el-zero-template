@@ -1,0 +1,33 @@
+<div class="events">
+        <app-main-title title="Events"></app-main-title>
+        <div class="container">
+                <img src="imgs/events.png" alt="Events">
+                <div class="info">
+                        <div class="time">
+                                @for (item of units; track item.unit) {
+                                <div class="unit">
+                                        <span>{{item.duration}}</span>
+                                        <span>{{item.unit}}</span>
+                                </div>
+                                }
+                        </div>
+
+                        <h2 class="title">
+                                Tech Masters Events 2026
+                        </h2>
+                        <p class="description">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                                Amet similique unde officia perferendis alias? Mollitia,
+                                voluptatibus culpa, sint odit ipsa non omnis illo rerum ut iusto possimus nostrum,
+                                sed explicabo.
+                        </p>
+                </div>
+
+                <div class="subscribe">
+                        <form>
+                                <input type="email" placeholder="Enter Your email">
+                                <button type="submit">Subscribe</button>
+                        </form>
+                </div>
+        </div>
+</div>
+<div class="spikes"></div>

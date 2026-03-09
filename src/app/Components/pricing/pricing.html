@@ -1,0 +1,11 @@
+<div class="pricing">
+        <app-main-title title="Pricing"></app-main-title>
+        <div class="container">
+
+                @for (item of data; track item.type) {
+                <app-pricing-card [image]="item.image" [duration]="item.duration" [benefits]="item.benefits"
+                        [type]="item.type" [price]="item.price">
+                </app-pricing-card>
+                }
+        </div>
+</div>

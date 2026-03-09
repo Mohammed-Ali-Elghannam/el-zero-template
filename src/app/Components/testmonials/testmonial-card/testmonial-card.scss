@@ -1,0 +1,47 @@
+@use '../../../../variables' as *;
+
+.box {
+        padding: 20px;
+        border-radius: 6px;
+        background-color: white;
+        position: relative;
+        box-shadow: 0 2px 4px rgb(0 0 0 / 10%);
+
+        img {
+                position: absolute;
+                top: -40px;
+                right: -10px;
+                border: 10px solid $section-background;
+                width: 100px;
+                height: 100px;
+                border-radius: 50%;
+        }
+
+        h3 {
+                color: $primary-color;
+                margin: 0 0 10px;
+        }
+
+        .title {
+                color: #555;
+                display: block;
+                margin-bottom: 12px;
+        }
+
+        .rate {
+                color: $primary-color;
+                font-weight: bold;
+                font-size: 18px;
+
+                i {
+                        color: rgb(230, 196, 4);
+                }
+        }
+
+        p {
+                line-height: 1.5;
+                color: #777;
+                margin-top: 10px;
+                margin-bottom: 0;
+        }
+}

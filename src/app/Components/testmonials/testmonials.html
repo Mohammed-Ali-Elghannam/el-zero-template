@@ -1,0 +1,9 @@
+<div class="testmonials">
+        <app-main-title title="Testmonials"></app-main-title>
+        <div class="container">
+                @for (person of data; track person.name) {
+                        <app-testmonial-card [image]="person.image" [rate]="person.rate" [name]="person.name" [title]="person.title"></app-testmonial-card>
+                }
+                
+        </div>
+</div>

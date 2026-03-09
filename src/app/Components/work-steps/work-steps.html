@@ -1,0 +1,11 @@
+<div class="work-steps">
+        <app-main-title title="How It Works"></app-main-title>
+        <div class="container">
+                <img src="imgs/work-steps.png" alt="Work-steps">
+                <div class="info">
+                        @for (item of data; track item.title) {
+                                <app-work-step-card [imgae]="item.image" [title]="item.title" ></app-work-step-card>
+                        }
+                </div>
+        </div>
+</div>

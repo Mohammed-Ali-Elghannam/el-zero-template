@@ -1,0 +1,23 @@
+
+<div class="box">
+
+        @if (type === 'Advanced') {
+                <div class="label">Most Popular</div>
+        }
+        <div class="title">
+                {{type}}
+        </div>
+        <img [src]="image" [alt]="type">
+        <div class="price">
+                <span class="amount">{{price}}</span>
+                <span class="time">{{duration}}</span>
+        </div>
+
+        <ul>
+                @for (item of benefits; track item) {
+                <li><i class="ri-check-line"></i>{{item}}</li>
+                }
+        </ul>
+
+        <a> Choose Plan</a>
+</div>

@@ -1,1 +1,75 @@
 /* You can add global styles to this file, and also import other style files */
+
+* {
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+}
+
+html {
+        scroll-behavior: smooth;
+}
+
+body {
+        // font-family: "Story Script", sans-serif;
+        // font-weight: 400;
+        // font-style: normal;
+        font-family: "Oswald", sans-serif;
+        font-optical-sizing: auto;
+        
+}
+
+a {
+        text-decoration: none;
+        cursor: pointer;
+}
+
+ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+}
+
+.container {
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 15px;
+        padding-right: 15px;
+}
+
+.spikes {
+
+        position: relative;
+
+        &::after {
+                content: '';
+                height: 40px;
+                width: 100%;
+                position: absolute;
+                right: 0;
+                top: -1px;
+                z-index: 1;
+                background-image:
+                        linear-gradient(135deg, white 25%, transparent 25%), linear-gradient(225deg, white 25%, transparent 25%);
+                background-size: 40px 40px;
+        }
+}
+
+@media(min-width:768px) {
+        .container {
+                width: 750px;
+        }
+}
+
+@media(min-width:992px) {
+        .container {
+                width: 970px;
+        }
+}
+
+
+@media(min-width:1200px) {
+        .container {
+                width: 1170px;
+        }
+}

@@ -1,0 +1,14 @@
+
+<div class="our-skills">
+        <app-main-title title="Skills"></app-main-title>
+        <div class="container">
+                <img src="imgs/skills.png" alt="Skills">
+                <div class="skills">
+                        @for (skill of skills; track skill.name) {
+                                <app-skill-item [name]="skill.name" [progress]="skill.progress"></app-skill-item>
+                        }
+                         
+                </div>
+        </div>
+</div>
+  <div class="spikes"></div>

@@ -1,0 +1,9 @@
+<div class="services">
+        <app-main-title title="Services"></app-main-title>
+        <div class="container">
+               @for (item of data; track item.title) {
+                <app-service-card [count]="item.count" [title]="item.title" [icon]="item.icon"></app-service-card>
+               }
+                
+        </div>
+</div>

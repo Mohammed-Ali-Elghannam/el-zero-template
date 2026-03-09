@@ -1,0 +1,97 @@
+@use '../../../../variables' as *;
+
+.box {
+        background-color: white;
+        position: relative;
+        box-shadow: 0 12px 20px 0 rgb(0 0 0 /13%), 0 2px 4px 0 rgb(0 0 0 /12%);
+        counter-increment: services;
+        transition: 0.3s;
+
+        i {
+                padding-top: 30px;
+                margin: 0 auto 20px;
+                font-size: 60px;
+                font-weight: 600;
+                display: block;
+                color: #D5D5D5;
+                text-align: center;
+        }
+
+        h3 {
+                font-size: 24px;
+                font-weight: 600;
+                color: $primary-color;
+                text-align: center;
+                margin: 20px 0;
+        }
+
+        .info {
+                background-color: #f9f9f9;
+                padding: 15px;
+                position: relative;
+                text-align: right;
+                overflow: hidden;
+
+                a {
+                        color: $primary-color;
+                }
+
+                span {
+                        position: absolute;
+                        z-index: 5;
+                        top: 0;
+                        left: 0;
+                        height: 100%;
+                        width: 95px;
+                        font-size: 30px;
+                        font-weight: 600;
+                        background-color: $primary-color;
+                        color: white;
+                        padding: 0 10px;
+                        justify-content: center;
+                        align-items: center;
+                        display: flex;
+
+                        &::after {
+                                content: '';
+                                z-index: -1;
+                                left: 80px;
+                                top: 0;
+                                width: 50px;
+                                background-color: #D5D5D5;
+                                position: absolute;
+                                height: calc(100% + 0.4px);
+                                transform: skewX(-30deg);
+                        }
+
+
+
+                }
+
+                
+
+
+
+
+        }
+
+        &::before {
+                content: '';
+                position: absolute;
+                width: 0;
+                height: 3px;
+                top: -3px;
+                left: 50%;
+                transform: translateX(-50%);
+                background-color: $primary-color;
+                transition: 0.3s;
+        }
+
+        &:hover {
+                transform: translateY(-10px);
+
+                &::before {
+                        width: 100%;
+                }
+        }
+}
